@@ -1,0 +1,10 @@
+{
+  "name": "german-it-job-scraper",
+  "version": "1.0.0",
+  "buildTag": "latest",
+  "env": {
+    "APIFY_HEADLESS": "1",
+    "APIFY_MEMORY_MBYTES": "4096",
+    "APIFY_TIMEOUT_AT": "7200000"
+  }
+}
