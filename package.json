@@ -2,6 +2,7 @@
   "name": "german-it-job-scraper",
   "version": "1.0.0",
   "description": "Apify Actor zum Scrapen von deutschen IT-Jobs und Kontaktdatenrecherche",
+  "type": "module",
   "main": "src/main.js",
   "scripts": {
     "start": "node src/main.js",
